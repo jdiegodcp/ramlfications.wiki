@@ -42,13 +42,13 @@ Timeline: ? Need to finish spec'ing out [RAML v1.0 Roadmap][v1.0roadmap]
 ### Features
 
 * [Issue 3][3]: Handle `!pluralize` and `!singularize` functions to ``<< parameters >>``
-* [Issue 5][5]: Parsing & filling in of ``<< parameters >>`` into individual resources
+* [Issue 2][2]: Parsing & filling in of ``<< parameters >>`` into individual resources
 * [Issue 54][54]: Support for RAML spec version 1.0 - see [RAML v1.0 Roadmap][v1.0roadmap] for more detail
 
 
 [14]: https://github.com/spotify/ramlfications/issues/14
 [3]: https://github.com/spotify/ramlfications/issues/3
-[5]: https://github.com/spotify/ramlfications/issues/5
+[2]: https://github.com/spotify/ramlfications/issues/2
 [23]: https://github.com/spotify/ramlfications/issues/23
 [37]: https://github.com/spotify/ramlfications/issues/37
 [43]: https://github.com/spotify/ramlfications/issues/43
