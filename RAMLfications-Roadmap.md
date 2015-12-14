@@ -57,5 +57,5 @@ Timeline: ? Need to finish spec'ing out [RAML v1.0 Roadmap][v1.0roadmap]
 [65]: https://github.com/spotify/ramlfications/pull/65
 [54]: https://github.com/spotify/ramlfications/issues/54
 [taskboard]: https://waffle.io/spotify/ramlfications
-[v1.0roadmap]:
+[v1.0roadmap]: https://github.com/spotify/ramlfications/wiki/RAML-v1.0-Roadmap
 
