@@ -25,7 +25,7 @@ Be sure to check out our [task board][taskboard] to see what's being worked on a
 
 * [PR 52][52]: Add class Node List
 * [PR 55][55]: Fix how args are passed into pytest in setup.py
-* [PR 57][57]: Reqork URI params trait spec/tests
+* [PR 57][57]: Rework URI params trait spec/tests
 * [PR 65][65]: Raise descriptive LoadRAMLError when invalid JSON data is loaded
 
 
