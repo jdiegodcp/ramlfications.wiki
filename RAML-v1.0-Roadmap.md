@@ -4,5 +4,10 @@
 
 All the tasks related to adding [RAML v1.0 specification][ramlv10] support to `ramlfications`.
 
+## Features/Additions
+
+* [Data Types](https://github.com/spotify/ramlfications/wiki/RAML-v1.0:-Data-Types)
+
+## Breaking Changes
 
 [ramlv10]: http://docs.raml.org/specs/1.0/
