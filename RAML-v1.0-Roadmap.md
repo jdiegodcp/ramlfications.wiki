@@ -11,11 +11,14 @@ All the tasks related to adding [RAML v1.0 specification][ramlv10] support to `r
 * [ ] Overlays
 * [ ] Extensions
 * [ ] Named examples
-* [ ] Shit to validate for Data Types
+* [ ] What to validate for Data Types
+* [ ] Issue(s) related to Annotations implementation
+* [ ] Expected API behavior for Annotations
 
 ## Features/Additions
 
 * [Data Types](https://github.com/spotify/ramlfications/wiki/RAML-v1.0:-Data-Types)
+* [Annotations](https://github.com/spotify/ramlfications/wiki/RAML-v1.0:-Annotations)
 
 ## Breaking Changes
 
