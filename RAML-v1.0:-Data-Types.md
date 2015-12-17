@@ -57,6 +57,10 @@ These are educated suggestions, and more meant for developers unfamiliar with th
 
 Some examples (I think most of them are only `RAML 0.8` right now) for testing and debugging can be found [here](http://docs.raml.org/apis/).
 
+### Questions
+
+* Should there be a property called `data_types` attached to the Root Node, which holds a list of `DataType` objects? Not sure if one has the ability to declare inline types, as Data Types don't necessarily have to be defined in the API Root of the RAML file.
+
 ## Proposed API Behavior
 
 ### Input
