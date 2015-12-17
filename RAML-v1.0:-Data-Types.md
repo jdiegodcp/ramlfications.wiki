@@ -9,6 +9,7 @@ Contents:
 
 Related issues:
 
+* [Issue #69](https://github.com/spotify/ramlfications/issues/69)
 
 
 ## Data Types as described in the RAML spec
