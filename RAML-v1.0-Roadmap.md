@@ -7,13 +7,13 @@ All the tasks related to adding [RAML v1.0 specification][ramlv10] support to `r
 ## Scoping TODOs
 
 * [ ] Security Scheme Settings
-* [ ] Extensions
 * [ ] Named examples
 * [ ] What to validate for Data Types
 * [ ] Related issues for:
     * [ ] Annotations
     * [ ] Libraries
     * [ ] Overlays
+    * [ ] Extensions
 * [ ] Expected API behavior for Annotations
 
 ## Features/Additions
@@ -22,6 +22,7 @@ All the tasks related to adding [RAML v1.0 specification][ramlv10] support to `r
 * [Annotations](https://github.com/spotify/ramlfications/wiki/RAML-v1.0:-Annotations)
 * [Libraries](https://github.com/spotify/ramlfications/wiki/RAML-v1.0:-Libraries)
 * [Overlays](https://github.com/spotify/ramlfications/wiki/RAML-v1.0:-Overlays)
+* [Extensions](https://github.com/spotify/ramlfications/wiki/RAML-v1.0:-Extensions)
 
 ## Breaking Changes
 
