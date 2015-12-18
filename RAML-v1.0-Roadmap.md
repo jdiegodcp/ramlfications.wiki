@@ -10,9 +10,10 @@ All the tasks related to adding [RAML v1.0 specification][ramlv10] support to `r
 * [ ] Extensions
 * [ ] Named examples
 * [ ] What to validate for Data Types
-* [ ] Related issues:
+* [ ] Related issues for:
     * [ ] Annotations
     * [ ] Libraries
+    * [ ] Overlays
 * [ ] Expected API behavior for Annotations
 
 ## Features/Additions
