@@ -51,9 +51,12 @@ These are educated suggestions, and more meant for developers unfamiliar with th
     - Response body
 * Nota bene: there is already a `type` parameter for many/all of the above parameter objects
 * In `ramlfications/parser.py`, there should be a function that creates all data types define in a provided RAML file (including any external RAML/JSON/XML file it may `!include`/refer to), and be called from within `parse_raml`
-* `ramlfications/validate.py` should ensure the file header of `#%RAML 1.0 DataType`
+* `ramlfications/validate.py` should ensure the file header is one of the following:
+    * `#%RAML 1.0 DataType`
+    * `#%RAML 1.0 Library`
+    * `#%RAML 1.0`
 * Not sure if `ramlfications/loader.py` should be affected in any way; perhaps if we want to do anything special with the file header of `#%RAML 1.0 DataType`
-* Tests for everything, of course!
+* Tests & documentation for everything, of course!
 
 Some examples (I think most of them are only `RAML 0.8` right now) for testing and debugging can be found [here](http://docs.raml.org/apis/).
 
@@ -179,7 +182,7 @@ DataType(name='Album')
 # currently `body.schema` returns OrderedDicts
 # but I could be convinced to do `jsonschema` objects for application/json
 # and `lxml` objects for application/xml response bodies per issue #15
->>> OrderedDict([('artists', [OrderedDict([('type', ...), ...]))]), ('copyright', [OrderedDict([('type', ...), ...])]), ('external_ids', ...), ('genres', [OrderedDict([('type', 'string[]'), ('description', 'The popularity of...'), ...)])]), ...])
+OrderedDict([('artists', [OrderedDict([('type', ...), ...]))]), ('copyright', [OrderedDict([('type', ...), ...])]), ('external_ids', ...), ('genres', [OrderedDict([('type', 'string[]'), ('description', 'The popularity of...'), ...)])]), ...])
 >>> album = data.data_type
 >>> album.family
 'object'  # or scalar, array,  or external
