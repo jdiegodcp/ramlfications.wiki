@@ -2,10 +2,18 @@
 
 Want to know what's going on? Want to help out? Please dive in! 
 
-Be sure to check out our [task board][taskboard] to see what's being worked on actively, the progress of such tasks, and anything that's available to be picked up and worked on. Please check out the [How to Contribute](https://ramlfications.readthedocs.org/en/latest/contributing.html) documentation for how to contribute to RAMLfications as well as what the labels on issues and the [task board][taskboard] mean.
+### Dev resources
+
+* "Agile" [task board][taskboard] - see what's being worked on actively, the progress of such tasks, and anything that's available to be picked up and worked on
+* [Contributors' guidelines](https://ramlfications.readthedocs.org/en/latest/contributing.html) - how to contribute to RAMLfications as well as what the labels on issues and the [task board][taskboard] mean.
+
+### Upcoming Versions
 
 * [v0.1.9](#ramlfications-v019-roadmap)
 * [v0.2.0](#ramlfications-v020-roadmap)
+
+For any issues that are not assigned to one of the above versions, one can assume they will be a part of future releases. Of course, feel free to argue (on the issue themselves) to get them into one of the above releases :).
+
 
 ## RAMLfications v0.1.9 Roadmap
 
