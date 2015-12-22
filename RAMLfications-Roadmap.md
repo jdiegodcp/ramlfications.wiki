@@ -64,7 +64,6 @@ Basically all outstanding issues that haven't been slated for v0.1.9 or v0.2.0:
 
 * [Issue 49][49] - Tree prints out multiple of the same endpoint when verbose = 0
 * [Issue 50][50] - with `tree`, nested resources still contain parent path as opposed to the shell `tree` command
-* [Issue 51][51] - Errors aren't collected for multiple items being validated 
 
 ### Features
 
