@@ -1,7 +1,8 @@
 # Libraries
 
 
-Related issues: **TODO**
+Related issues:
+* [Issue 71](https://github.com/spotify/ramlfications/issues/71)
 
 
 ## Libraries as described in the RAML spec
