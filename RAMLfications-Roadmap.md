@@ -18,7 +18,6 @@ Be sure to check out our [task board][taskboard] to see what's being worked on a
 
 * [Issue 23][23]: Resource type inheritance
 * [Issue 37][37]: Preserve order of URI parameters
-* [Issue 43][43]: Support optional properties in resource types (not just methods) and traits
 * [Issue 56][56]: URI parameters missing if not listed in `uriParameters` property
 
 ### PRs to review
@@ -37,12 +36,13 @@ Timeline: ? Need to finish spec'ing out [RAML v1.0 Roadmap][v1.0roadmap]
 
 [Milestone view](https://github.com/spotify/ramlfications/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%220.2.0+release%22+)
 * [Issue 14][14]: Top level schemas are not resolved when assigned to resources
+* [Issue 43][43]: Support optional properties in resource types (not just methods) and traits
 * [Issue 51][51]: Errors aren't collected for multiple of the same item being validated (e.g. multiple protocols)
 
 ### Features
 
-* [Issue 3][3]: Handle `!pluralize` and `!singularize` functions to ``<< parameters >>``
 * [Issue 2][2]: Parsing & filling in of ``<< parameters >>`` into individual resources
+* [Issue 3][3]: Handle `!pluralize` and `!singularize` functions to ``<< parameters >>``
 * [Issue 54][54]: Support for RAML spec version 1.0 - see [RAML v1.0 Roadmap][v1.0roadmap] for more detail
 
 
