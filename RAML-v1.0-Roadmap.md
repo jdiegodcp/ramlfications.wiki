@@ -28,7 +28,7 @@ All the tasks related to adding [RAML v1.0 specification][ramlv10] support to `r
 #### Features
 
 * [Issue 2](https://github.com/spotify/ramlfications/issues/2): Parsing & filling in of `<< parameters >>` into individual resources
-* [Issue 3](https://github.com/spotify/ramlfications/issues/3}: Handle `!pluralize` and `!singularize` functions to `<< parameters >>`
+* [Issue 3](https://github.com/spotify/ramlfications/issues/3): Handle `!pluralize` and `!singularize` functions to `<< parameters >>`
 
 #### RAML Specification update to 1.0
 * [Data Types](https://github.com/spotify/ramlfications/wiki/RAML-v1.0:-Data-Types)
