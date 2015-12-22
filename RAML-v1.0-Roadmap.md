@@ -9,7 +9,6 @@ All the tasks related to adding [RAML v1.0 specification][ramlv10] support to `r
 * [ ] Security Scheme Settings
 * [ ] What to validate for Data Types
 * [ ] Related issues for:
-    * [ ] Annotations
     * [ ] Libraries
     * [ ] Overlays
     * [ ] Extensions
