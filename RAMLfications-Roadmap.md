@@ -18,7 +18,7 @@ For any issues that are not assigned to one of the above versions, one can assum
 
 ## RAMLfications v0.1.9 Roadmap
 
-**Timeline:** ? Need to finish spec'ing out [RAML v1.0 Roadmap][v1.0roadmap]
+**Timeline:** Release date goal: 12/27/2015
 
 
 ### Issues to fix
@@ -41,7 +41,7 @@ For any issues that are not assigned to one of the above versions, one can assum
 
 ## RAMLfications v0.2.0 Roadmap
 
-Timeline: ? Need to finish spec'ing out [RAML v1.0 Roadmap][v1.0roadmap]
+Timeline: Release date goal: 12/27/2015 (super optimistic!)
 
 ### Issues to fix
 
