@@ -13,6 +13,7 @@ All the tasks related to adding [RAML v1.0 specification][ramlv10] support to `r
     * [ ] Extensions
     * [ ] Named Examples
 * [ ] Expected API behavior for Annotations
+* [ ] Merge rules for Overlays & Extensions
 * [ ] Breaking changes
 
 
