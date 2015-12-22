@@ -11,6 +11,7 @@ Want to know what's going on? Want to help out? Please dive in!
 
 * [v0.1.9](#ramlfications-v019-roadmap)
 * [v0.2.0](#ramlfications-v020-roadmap)
+* [v0.2.x](#ramlfications-v02x-roadmap)
 
 For any issues that are not assigned to one of the above versions, one can assume they will be a part of future releases. Of course, feel free to argue (on the issue themselves) to get them into one of the above releases :).
 
@@ -24,9 +25,11 @@ For any issues that are not assigned to one of the above versions, one can assum
 
 [Milestone View](https://github.com/spotify/ramlfications/issues?q=is%3Aopen+is%3Aissue+milestone%3A%220.1.9+release%22)
 
-* [Issue 23][23]: Resource type inheritance
+* [Issue 23][23] & [Issue 47][47]: Resource type inheritance
 * [Issue 37][37]: Preserve order of URI parameters
 * [Issue 56][56]: URI parameters missing if not listed in `uriParameters` property
+* [Issue 60][60]: RAML version supported in `ramlfications` (documentation)
+* [Issue 68][68]: Document the ability to not validate RAML file when parsing
 
 ### PRs to review
 
@@ -53,7 +56,32 @@ Timeline: ? Need to finish spec'ing out [RAML v1.0 Roadmap][v1.0roadmap]
 * [Issue 3][3]: Handle `!pluralize` and `!singularize` functions to ``<< parameters >>``
 * [Issue 54][54]: Support for RAML spec version 1.0 - see [RAML v1.0 Roadmap][v1.0roadmap] for more detail
 
+## RAMLfications v0.2.x Roadmap
 
+Basically all outstanding issues that haven't been slated for v0.1.9 or v0.2.0:
+
+### Issues
+
+* [Issue 49][49] - Tree prints out multiple of the same endpoint when verbose = 0
+* [Issue 50][50] - with `tree`, nested resources still contain parent path as opposed to the shell `tree` command
+* [Issue 51][51] - Errors aren't collected for multiple items being validated 
+
+### Features
+
+* [Issue 5][5] - Construct RAML via Python objects then `dump`/`dumps` them to file/string output
+* [Issue 15][15] - Return json & lxml schema objects rather than Python objects
+
+### Other
+* Outstanding question/discussion: [Issue 67][67] - Should ResourceNodes include methods?
+
+[47]: https://github.com/spotify/ramlfications/issues/47
+[60]: https://github.com/spotify/ramlfications/issues/60
+[49]: https://github.com/spotify/ramlfications/issues/49
+[67]: https://github.com/spotify/ramlfications/issues/67
+[68]: https://github.com/spotify/ramlfications/issues/68
+[5]: https://github.com/spotify/ramlfications/issues/5
+[15]: https://github.com/spotify/ramlfications/issues/15
+[50]: https://github.com/spotify/ramlfications/issues/50
 [14]: https://github.com/spotify/ramlfications/issues/14
 [3]: https://github.com/spotify/ramlfications/issues/3
 [2]: https://github.com/spotify/ramlfications/issues/2
