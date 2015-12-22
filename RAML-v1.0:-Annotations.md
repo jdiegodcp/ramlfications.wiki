@@ -5,7 +5,9 @@
 3. [Where to start](#where-to-start)
 4. [Proposed API behavior](#proposed-api-behavior)
 
-Related issues: **TODO**
+Related issues: 
+
+* [Issue 70](https://github.com/spotify/ramlfications/issues/70)
 
 
 ## Broad Implementation TODOs
