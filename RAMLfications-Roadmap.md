@@ -9,7 +9,7 @@ Want to know what's going on? Want to help out? Please dive in!
 
 ### Upcoming Versions
 
-* [v0.1.9](#ramlfications-v019-roadmap)
+* ~~[v0.1.9](#ramlfications-v019-roadmap)~~ released!
 * [v0.2.0](#ramlfications-v020-roadmap)
 * [v0.2.x](#ramlfications-v02x-roadmap)
 
