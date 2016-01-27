@@ -1,8 +1,9 @@
-# RAML v1.0 Roadmap
+# RAMLfications v0.2.0 Release
 
 **CAUTION**: roadmap is currently being worked on & spec'ed out. 
+**NOTE**: The [v0.2.0-dev](https://github.com/spotify/ramlfications/tree/v0.2.0-dev) branch has been created for the `ramlfications` v0.2.0 release.
 
-All the tasks related to adding [RAML v1.0 specification][ramlv10] support to `ramlfications`.
+All the tasks related to v0.2.0 release, including adding [RAML v1.0 specification][ramlv10] support to `ramlfications`.
 
 ## Scoping TODOs
 
@@ -24,6 +25,7 @@ All the tasks related to adding [RAML v1.0 specification][ramlv10] support to `r
 * [Issue 14](https://github.com/spotify/ramlfications/issues/14): Top level schemas are not resolved when assigned to resources
 * [Issue 43](https://github.com/spotify/ramlfications/issues/43): Support optional properties in resource types (not just methods) and traits
 * [Issue 51](https://github.com/spotify/ramlfications/issues/51): Errors aren't collected for multiple of the same item being validated (e.g. multiple protocols)
+* I b0rk3d preserving URI order when cleaning up the parsing logic. :open_mouth: 
 
 #### Features
 
