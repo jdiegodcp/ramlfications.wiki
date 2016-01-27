@@ -1,5 +1,5 @@
 #### [Development Roadmap](https://github.com/spotify/ramlfications/wiki/RAMLfications-Roadmap)
-* [v0.1.9 Release](https://github.com/spotify/ramlfications/wiki/RAMLfications-Roadmap#ramlfications-v019-roadmap)
+* ~~[v0.1.9 Release](https://github.com/spotify/ramlfications/wiki/RAMLfications-Roadmap#ramlfications-v019-roadmap)~~ Done!
 * [v0.2.0 Release](https://github.com/spotify/ramlfications/wiki/RAML-v1.0-Roadmap)
     * [Annotations](https://github.com/spotify/ramlfications/wiki/RAML-v1.0:-Annotations)
     * [Data Types](https://github.com/spotify/ramlfications/wiki/RAML-v1.0:-Data-Types)
