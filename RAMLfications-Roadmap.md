@@ -27,8 +27,8 @@ Timeline: Release date goal: ~~12/27/2015 (super optimistic!)~~ 2/21/2016 (proba
 * [ ] [Issue 14][14]: Top level schemas are not resolved when assigned to resources
 * [ ] [Issue 43][43]: Support optional properties in resource types (not just methods) and traits
 * [ ] [Issue 51][51]: Errors aren't collected for multiple of the same item being validated (e.g. multiple protocols)
-* Fix "preserve URI parameter order" that I b0rk3d with the reorg of parsing logic on the new [branch](https://github.com/spotify/ramlfications/tree/v0.2.0-dev)
-* Fix "URI parameters missing if not listed in `uriParameters` property" that I b0rk3d with the reorg of parsing logic on the new [branch](https://github.com/spotify/ramlfications/tree/v0.2.0-dev)
+* [x] Fix "preserve URI parameter order" that I b0rk3d with the reorg of parsing logic on the new [branch](https://github.com/spotify/ramlfications/tree/v0.2.0-dev)
+* [x] Fix "URI parameters missing if not listed in `uriParameters` property" that I b0rk3d with the reorg of parsing logic on the new [branch](https://github.com/spotify/ramlfications/tree/v0.2.0-dev)
 
 ### Features
 
