@@ -18,7 +18,7 @@ For any issues that are not assigned to one of the above versions, one can assum
 
 ## RAMLfications v0.2.0 Roadmap
 
-Timeline: Release date goal: 12/27/2015 (super optimistic!)
+Timeline: Release date goal: ~~12/27/2015 (super optimistic!)~~ 2/21/2016 (probably still super optimistic!)
 
 ### Issues to fix
 
