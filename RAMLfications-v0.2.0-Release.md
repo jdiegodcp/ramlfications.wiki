@@ -1,7 +1,7 @@
 # RAMLfications v0.2.0 Release
 
-**CAUTION**: roadmap is currently being worked on & spec'ed out.
-<p>
+### LAST UPDATED: February 2, 2016 <p>
+**CAUTION**: roadmap is currently being worked on & spec'ed out.<p>
 **NOTE**: The [v0.2.0-dev](https://github.com/spotify/ramlfications/tree/v0.2.0-dev) branch has been created for the `ramlfications` v0.2.0 release.
 
 All the tasks related to v0.2.0 release, including adding [RAML v1.0 specification][ramlv10] support to `ramlfications`.
@@ -26,7 +26,7 @@ All the tasks related to v0.2.0 release, including adding [RAML v1.0 specificati
 * [ ] [Issue 14](https://github.com/spotify/ramlfications/issues/14): Top level schemas are not resolved when assigned to resources
 * [ ] [Issue 43](https://github.com/spotify/ramlfications/issues/43): Support optional properties in resource types (not just methods) and traits
 * [ ] [Issue 51](https://github.com/spotify/ramlfications/issues/51): Errors aren't collected for multiple of the same item being validated (e.g. multiple protocols)
-* [ ] **[DOING]** I b0rk3d preserving URI order & creating undeclared URI parameters when cleaning up the parsing logic. :open_mouth: 
+* [x] **[\[DONE\]](https://github.com/spotify/ramlfications/pull/82)** I b0rk3d preserving URI order & creating undeclared URI parameters when cleaning up the parsing logic. :open_mouth:
 * [ ] Cleaning up/reorganize testing - it's a bit of a brittle mess.
 
 #### Features
@@ -37,7 +37,7 @@ All the tasks related to v0.2.0 release, including adding [RAML v1.0 specificati
 * [ ] Add warnings for dropping Python 2.6 support (eventually...perhaps for 0.3.0)
 
 #### RAML Specification update to 1.0
-* [ ] **[DOING]** [Data Types](https://github.com/spotify/ramlfications/wiki/RAML-v1.0:-Data-Types) - being worked on by [tardyp](https://github.com/tardyp) (thank you!)
+* [ ] **[\[DOING\]](https://github.com/spotify/ramlfications/pull/80)** [Data Types](https://github.com/spotify/ramlfications/wiki/RAML-v1.0:-Data-Types) - being worked on by [tardyp](https://github.com/tardyp) (thank you!)
 * [ ] [Annotations](https://github.com/spotify/ramlfications/wiki/RAML-v1.0:-Annotations)
 * [ ] [Libraries](https://github.com/spotify/ramlfications/wiki/RAML-v1.0:-Libraries)
 * [ ] [Overlays](https://github.com/spotify/ramlfications/wiki/RAML-v1.0:-Overlays)
