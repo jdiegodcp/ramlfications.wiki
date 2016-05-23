@@ -38,6 +38,30 @@ Timeline: Release date goal: ~~12/27/2015 (super optimistic!)~~ 2/21/2016 (proba
 * [ ] **[DOING]** [PR 52][52]: Add class Node List
 * [ ] [PR 65][65]: Raise descriptive LoadRAMLError when invalid JSON data is loaded
 
+### Cleanup
+
+This is from the [object-oriented reorganization of parsing](https://github.com/spotify/ramlfications/pull/102):
+
+* Tests to fix:
+    * [ ] `v020tests/integration/test_github.py`
+    * [ ] `v020tests/integration/test_twitter.py`
+    * [ ] `v020tests/unit/test_main.py::test_tree_invalid` - this also hangs on my system, but will continue once sent an interuption signal. Must investigate.
+    * [ ] `v020tests/unit/test_nodelist.py::test_nodelist_ramlfications_integration`
+    * [ ] `v020tests/unit/test_validate.py`
+    * [ ] `v020tests/unit/parser/test_parser.py`
+
+* Unit tests to write:
+    * [ ] `ramlfications/utils/__init__.py`
+    * [ ] `ramlfications/utils/_decorators.py`
+    * [ ] `ramlfications/utils/common.py`
+    * [ ] `ramlfications/utils/parameter.py`
+    * [ ] `ramlfications/utils/parser.py`
+    * [ ] `ramlfications/parser/__init__.py`
+    * [ ] `ramlfications/parser/base.py`
+    * [ ] `ramlfications/parser/mixins.py`
+    * [ ] `ramlfications/parser/parameters.py`
+    * [ ] `ramlfications/parser/types.py`
+
 ## RAMLfications v0.2.x Roadmap
 
 Basically all outstanding issues that haven't been slated for v0.1.9 or v0.2.0:
