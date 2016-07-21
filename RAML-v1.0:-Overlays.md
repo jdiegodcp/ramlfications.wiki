@@ -44,7 +44,7 @@ Related issues:
 
 ### Input
 
-Main RMAL file, `api.raml` (snippet):
+Main RAML file, `api.raml` (snippet):
 
 ```RAML
 #%RAML 1.0
