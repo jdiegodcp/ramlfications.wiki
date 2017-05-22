@@ -4,8 +4,13 @@ Notes for [freddrake](https://github.com/freddrake) and I during sprints for PyC
 ### Example/s
 
 * need to know if we're `!include something.json` because:
-    * don't know *what* data type (name) it is, and therefore get an unhashable value for RAML_DATA_TYPES
+    * validating based on JSON Schema / XSD or other outside schema definitions requires knowing what kind of data is being worked on
     * maybe need to parse external json/xml/raml/yaml included objects right after loading
         * per file-type validation
         * assert additional `properties` etc are not defined
-        
+
+### `!include`
+
+* including additional RAML / YAML should probably just graft the node into place
+
+* including non-RAML / non-YAML should present something about type of inclusion, since structural interpretation can be significantly different
