@@ -14,3 +14,8 @@ Notes for [freddrake](https://github.com/freddrake) and I during sprints for PyC
 * including additional RAML / YAML should probably just graft the node into place
 
 * including non-RAML / non-YAML should present something about type of inclusion, since structural interpretation can be significantly different
+
+
+### Missing values where None is a legal value
+
+We should define a NoValue / Undefined singleton that can be used for object attributes where `None` is considered an explicit value (likely specified as an explicit map key with no value in the YAML syntax).
