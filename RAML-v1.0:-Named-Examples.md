@@ -5,9 +5,9 @@ Related issues:
 ## Examples as described in the RAML spec
 
 * Sort of separate from `example` attribute that already exists; this new feature is sometimes referred to as "Named Examples"
-* Applies **only** to Data Types
+* Applies **only** to Data Types and Named Parameters
 * `examples` property may be used to attach multiple examples
-* `examples` can be an array or a map/dictionary
+* `examples` can be a map/dictionary
 
 ## Broad Implementation TODOs
 
