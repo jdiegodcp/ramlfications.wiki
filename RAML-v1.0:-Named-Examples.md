@@ -57,17 +57,6 @@ types:
       name: string
       address?: string
     examples:
-      - content:
-          name: Acme
-      - content:
-          name: Software Corp
-          address: 35 Central Street
-  Org_alt:
-    type: object
-    properties:
-      name: string
-      address?: string
-    examples:
       acme:
         content:
           name: Acme
@@ -109,14 +98,5 @@ str # or 'string'
 >>> org.examples[1].name
 'Software Corp'
 >>> org.examples[1].address
-'35 Central Street'
->>> org_alt = api.data_types[2]
->>> org_alt.examples
-[Example(of='acme'), Example(of='softwareCorp')]
->>> org_alt.examples[0].name
-'Acme'
->>> org_alt.examples[1].name
-'Software Corp'
->>> org_alt.examples[1].address
 '35 Central Street'
 ```
